@@ -22,16 +22,16 @@ text { text-rendering: geometricPrecision; }
   <g aria-hidden="true">
     <line x1="26" y1="32" x2="398" y2="32" stroke="#5B4041" stroke-opacity="0.85"/>
     <line x1="562" y1="32" x2="934" y2="32" stroke="#5B4041" stroke-opacity="0.85"/>
-    <text x="416" y="36.5" font-family="'Spline Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#FFB2B7" letter-spacing="1">0x01</text>
-    <text x="459" y="36.5" font-family="'Spline Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#AA888A" letter-spacing="1">// TOOLKIT</text>
+    <text x="416" y="36.5" font-family="'Spline Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#FFB2B7" letter-spacing="1" textLength="34" lengthAdjust="spacing">0x01</text>
+    <text x="459" y="36.5" font-family="'Spline Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#AA888A" letter-spacing="1" textLength="85" lengthAdjust="spacing">// TOOLKIT</text>
   </g>
 
   <g data-bounds="26 58 908 36">
     <g transform="translate(26 62)" fill="none" stroke="#FF516A" stroke-width="1.7" stroke-linecap="round">
       <svg width="26" height="26" viewBox="0 0 24 24"><path d="M12 2.5L3 7.5v9l9 5 9-5v-9l-9-5Z" stroke-linejoin="round"/><path d="M3 7.5l9 5 9-5M12 12.5v9" stroke-linejoin="round"/></svg>
     </g>
-    <text x="62" y="86" font-family="'Wix Madefor Display', sans-serif" font-size="28" font-weight="700" fill="#E7E1E3" letter-spacing="-0.28">Skills &amp; Toolkit</text>
-    <text x="934" y="86" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13.5" font-weight="600" fill="#5DE6FF" letter-spacing="0.3">// stack.verified</text>
+    <text x="62" y="86" font-family="'Wix Madefor Display', sans-serif" font-size="28" font-weight="700" fill="#E7E1E3" letter-spacing="-0.28" textLength="191.61" lengthAdjust="spacingAndGlyphs">Skills &amp; Toolkit</text>
+    <text x="934" y="86" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13.5" font-weight="600" fill="#5DE6FF" letter-spacing="0.3" textLength="142.81" lengthAdjust="spacing">// stack.verified</text>
   </g>
 
   
@@ -39,9 +39,9 @@ text { text-rendering: geometricPrecision; }
       <rect class="card-bg" x="26" y="110" width="292" height="136" rx="20" fill="#211F21" stroke="#5B4041"/>
       <line x1="48" y1="111" x2="296" y2="111" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
       <g data-bounds="46 124 252 28">
-        <text x="46" y="143" font-family="'Instrument Sans', sans-serif" font-size="17" font-weight="600" fill="#E7E1E3">Languages</text>
+        <text x="46" y="143" font-family="'Instrument Sans', sans-serif" font-size="17" font-weight="600" fill="#E7E1E3" textLength="88.17" lengthAdjust="spacingAndGlyphs">Languages</text>
         
-        <text x="298" y="143" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#FFB2B7">03</text>
+        <text x="298" y="143" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#FFB2B7" textLength="15.61" lengthAdjust="spacing">03</text>
       </g>
       <g data-bounds="46 182 252 42">
         
@@ -49,14 +49,14 @@ text { text-rendering: geometricPrecision; }
         <rect class="pill-bg" x="46" y="182" width="61" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
         <svg x="58" y="193.5" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 21,7 21,17 12,22 3,17 3,7" fill="#00599C"/>
       <path d="M15.8 14.3A4.5 4.5 0 1 1 15.8 9.7L14.1 10.7A2.6 2.6 0 1 0 14.1 13.3Z" fill="#FFFFFF"/></svg>
-        <text x="86" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2">C</text>
+        <text x="86" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="8" lengthAdjust="spacing">C</text>
       </g>
       <g class="skill-pill" data-bounds="117 182 77 42">
         <rect class="pill-bg" x="117" y="182" width="77" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
         <svg x="129" y="193.5" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 21,7 21,17 12,22 3,17 3,7" fill="#004482"/>
       <path d="M13.8 14.3A4.2 4.2 0 1 1 13.8 9.7L12.3 10.6A2.5 2.5 0 1 0 12.3 13.4Z" fill="#FFFFFF"/>
       <path d="M15.5 11.4H17.5M16.5 10.4V12.4M18.3 11.4H20.3M19.3 10.4V12.4" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></svg>
-        <text x="157" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2">C++</text>
+        <text x="157" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="24" lengthAdjust="spacing">C++</text>
       </g>
       <g class="skill-pill" data-bounds="204 182 85 42">
         <rect class="pill-bg" x="204" y="182" width="85" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
@@ -65,7 +65,7 @@ text { text-rendering: geometricPrecision; }
       <path d="M12.5 4C13.5 5.5 10.5 7 11.5 9.2C12 10.2 13 10.8 12.5 12" stroke="#E76F00" stroke-width="1.5" fill="none" stroke-linecap="round"/>
       <path d="M14.8 5.5C15.5 6.8 13.2 8 14.2 10" stroke="#E76F00" stroke-width="1.4" fill="none" stroke-linecap="round"/>
       <path d="M7.5 19.2C10.5 20.2 15.5 19.8 17 18.8" stroke="#E76F00" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
-        <text x="244" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2">Java</text>
+        <text x="244" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="32" lengthAdjust="spacing">Java</text>
       </g>
       </g>
     </g>
@@ -73,9 +73,9 @@ text { text-rendering: geometricPrecision; }
       <rect class="card-bg" x="334" y="110" width="292" height="136" rx="20" fill="#211F21" stroke="#5B4041"/>
       <line x1="356" y1="111" x2="604" y2="111" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
       <g data-bounds="354 124 252 28">
-        <text x="354" y="143" font-family="'Instrument Sans', sans-serif" font-size="17" font-weight="600" fill="#E7E1E3">Frontend</text>
+        <text x="354" y="143" font-family="'Instrument Sans', sans-serif" font-size="17" font-weight="600" fill="#E7E1E3" textLength="74.17" lengthAdjust="spacingAndGlyphs">Frontend</text>
         
-        <text x="606" y="143" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#5DE6FF">02</text>
+        <text x="606" y="143" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#5DE6FF" textLength="15.61" lengthAdjust="spacing">02</text>
       </g>
       <g data-bounds="354 182 252 42">
         
@@ -83,13 +83,13 @@ text { text-rendering: geometricPrecision; }
         <rect class="pill-bg" x="354" y="182" width="85" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
         <svg x="366" y="193.5" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><polygon points="4,3 20,3 18.5,19 12,21 5.5,19" fill="#E34F26"/>
       <path d="M7.5 7.5H16.5L16.2 10H10.2L10.4 12H16L15.4 16.8L12 17.8L8.6 16.8L8.4 14.5H10.6L10.7 15.5L12 15.9L13.3 15.5L13.5 13.8H8.2Z" fill="#FFFFFF"/></svg>
-        <text x="394" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2">HTML</text>
+        <text x="394" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="32" lengthAdjust="spacing">HTML</text>
       </g>
       <g class="skill-pill" data-bounds="449 182 77 42">
         <rect class="pill-bg" x="449" y="182" width="77" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
         <svg x="461" y="193.5" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><polygon points="4,3 20,3 18.5,19 12,21 5.5,19" fill="#1572B6"/>
       <path d="M7.5 7.5H16.5L16.1 10H9.8L10 12H15.9L15.3 16.8L12 17.8L8.7 16.8L8.5 14.5H10.7L10.8 15.5L12 15.9L13.2 15.5L13.5 13.7H8.4Z" fill="#FFFFFF"/></svg>
-        <text x="489" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2">CSS</text>
+        <text x="489" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="24" lengthAdjust="spacing">CSS</text>
       </g>
       </g>
     </g>
@@ -97,9 +97,9 @@ text { text-rendering: geometricPrecision; }
       <rect class="card-bg" x="642" y="110" width="292" height="136" rx="20" fill="#211F21" stroke="#5B4041"/>
       <line x1="664" y1="111" x2="912" y2="111" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
       <g data-bounds="662 124 252 28">
-        <text x="662" y="143" font-family="'Instrument Sans', sans-serif" font-size="17" font-weight="600" fill="#E7E1E3">Database</text>
+        <text x="662" y="143" font-family="'Instrument Sans', sans-serif" font-size="17" font-weight="600" fill="#E7E1E3" textLength="76.2" lengthAdjust="spacingAndGlyphs">Database</text>
         
-        <text x="914" y="143" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#FFB2B7">01</text>
+        <text x="914" y="143" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#FFB2B7" textLength="15.61" lengthAdjust="spacing">01</text>
       </g>
       <g data-bounds="662 182 252 42">
         
@@ -107,7 +107,7 @@ text { text-rendering: geometricPrecision; }
         <rect class="pill-bg" x="662" y="182" width="93" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
         <svg x="674" y="193.5" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17C6.5 12 9.5 7.5 14.5 6.5C17 6 19 7.5 19.5 9.5C17.5 9 16 9.5 15 10.5C16.5 11.5 18.5 13 19 15.5C16.5 14.5 14 14 12 14.5C10.5 15 9 16.5 8 18C7 17.5 6 17.2 5 17Z" fill="#00758F"/>
       <circle cx="15.8" cy="8.2" r="0.9" fill="#F29111"/></svg>
-        <text x="702" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2">MySQL</text>
+        <text x="702" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="40" lengthAdjust="spacing">MySQL</text>
       </g>
       </g>
     </g>
@@ -115,9 +115,9 @@ text { text-rendering: geometricPrecision; }
       <rect class="card-bg" x="26" y="262" width="292" height="136" rx="20" fill="#211F21" stroke="#5B4041"/>
       <line x1="48" y1="263" x2="296" y2="263" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
       <g data-bounds="46 276 252 28">
-        <text x="46" y="295" font-family="'Instrument Sans', sans-serif" font-size="17" font-weight="600" fill="#E7E1E3">Software</text>
+        <text x="46" y="295" font-family="'Instrument Sans', sans-serif" font-size="17" font-weight="600" fill="#E7E1E3" textLength="72.97" lengthAdjust="spacingAndGlyphs">Software</text>
         
-        <text x="298" y="295" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#5DE6FF">01</text>
+        <text x="298" y="295" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#5DE6FF" textLength="15.61" lengthAdjust="spacing">01</text>
       </g>
       <g data-bounds="46 334 252 42">
         
@@ -128,7 +128,7 @@ text { text-rendering: geometricPrecision; }
       <path d="M8.5 10.5H12V17.5H8.5A3.5 3.5 0 0 1 8.5 10.5Z" fill="#A259FF"/>
       <circle cx="15.5" cy="14" r="3.5" fill="#1ABCFE"/>
       <path d="M8.5 17.5H12V21A3.5 3.5 0 0 1 8.5 17.5Z" fill="#0ACF83"/></svg>
-        <text x="86" y="359.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2">Figma</text>
+        <text x="86" y="359.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="40" lengthAdjust="spacing">Figma</text>
       </g>
       </g>
     </g>
@@ -136,13 +136,13 @@ text { text-rendering: geometricPrecision; }
       <rect class="card-bg" x="334" y="262" width="600" height="136" rx="20" fill="#211F21" stroke="#5B4041"/>
       <line x1="356" y1="263" x2="912" y2="263" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
       <g data-bounds="354 276 560 28">
-        <text x="354" y="295" font-family="'Instrument Sans', sans-serif" font-size="17" font-weight="600" fill="#E7E1E3">Workflow &amp; Prototyping</text>
+        <text x="354" y="295" font-family="'Instrument Sans', sans-serif" font-size="17" font-weight="600" fill="#E7E1E3" textLength="193.89" lengthAdjust="spacingAndGlyphs">Workflow &amp; Prototyping</text>
         
         <g data-bounds="561.89 277.9 84.81 22">
           <rect x="561.89" y="277.9" width="84.81" height="22" rx="11" fill="#100E10" stroke="#5B4041"/>
-          <text x="571.89" y="292.86" font-family="'Spline Sans Mono', monospace" font-size="11" font-weight="600" fill="#64DCA0" letter-spacing="0.6">AI-NATIVE</text>
+          <text x="571.89" y="292.86" font-family="'Spline Sans Mono', monospace" font-size="11" font-weight="600" fill="#64DCA0" letter-spacing="0.6" textLength="64.81" lengthAdjust="spacing">AI-NATIVE</text>
         </g>
-        <text x="914" y="295" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#FFB2B7">02</text>
+        <text x="914" y="295" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#FFB2B7" textLength="15.61" lengthAdjust="spacing">02</text>
       </g>
       <g data-bounds="354 334 560 42">
         
@@ -150,7 +150,7 @@ text { text-rendering: geometricPrecision; }
         <rect class="pill-bg" x="354" y="334" width="141" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
         <svg x="366" y="345.5" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L19.5 19.5H15.8L12 10.8L8.2 19.5H4.5L12 3Z" fill="#5DE6FF"/>
       <circle cx="12" cy="17.5" r="2" fill="#FF516A"/></svg>
-        <text x="394" y="359.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2">Antigravity</text>
+        <text x="394" y="359.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="88" lengthAdjust="spacing">Antigravity</text>
       </g>
       <g class="skill-pill" data-bounds="505 334 157 42">
         <rect class="pill-bg" x="505" y="334" width="157" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
@@ -158,7 +158,7 @@ text { text-rendering: geometricPrecision; }
       <rect x="13" y="4" width="7" height="7" rx="3.5" fill="#EA4335"/>
       <rect x="4" y="13" width="7" height="7" rx="3.5" fill="#FBBC05"/>
       <rect x="13" y="13" width="7" height="7" rx="2" fill="#34A853"/></svg>
-        <text x="545" y="359.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2">Google Stitch</text>
+        <text x="545" y="359.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="104" lengthAdjust="spacing">Google Stitch</text>
       </g>
       </g>
     </g>
