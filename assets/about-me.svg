@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="544" viewBox="0 0 960 544" role="img" aria-label="About Me — CS Undergrad, Tech Aspirant, Former Officer Cadet (BMA); PC building, gaming, running, squash, fast tech learner">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-label="About Me — CS Undergrad, Tech Aspirant, Former Officer Cadet (BMA); PC building, gaming, running, squash, fast tech learner">
   <title>About Me — CS Undergrad, Tech Aspirant, Former Officer Cadet (BMA); PC building, gaming, running, squash, fast tech learner</title>
   <style><![CDATA[
 
@@ -14,7 +14,7 @@ text { text-rendering: geometricPrecision; }
 
   ]]></style>
   
-  <rect x="0.5" y="0.5" width="959" height="543" rx="20" fill="#151315" stroke="#5B4041"/>
+  <rect x="0.5" y="0.5" width="959" height="499" rx="20" fill="#151315" stroke="#5B4041"/>
   
   <g aria-hidden="true">
     <line x1="26" y1="32" x2="393.75" y2="32" stroke="#5B4041" stroke-opacity="0.85"/>
@@ -23,7 +23,7 @@ text { text-rendering: geometricPrecision; }
     <text x="454.75" y="36.5" font-family="'Spline Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#AA888A" letter-spacing="1" textLength="93.5" lengthAdjust="spacing">// ABOUT ME</text>
   </g>
 
-  <rect x="24" y="58" width="912" height="462" rx="20" fill="#1D1B1D" stroke="#5B4041"/>
+  <rect x="24" y="58" width="912" height="418" rx="20" fill="#1D1B1D" stroke="#5B4041"/>
 
   <g data-bounds="48 78 864 30">
     <svg x="48" y="78" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FF516A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.8 3.1-6.4 7-6.4s7 2.6 7 6.4"/></svg>
@@ -41,39 +41,42 @@ text { text-rendering: geometricPrecision; }
     <text x="504" y="150.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E3BDBF" letter-spacing="0.2" textLength="208" lengthAdjust="spacing">Former Officer Cadet (BMA)</text>
   </g>
   
-  <g data-bounds="48 182 864 72">
-    <text x="48" y="198" font-family="'Instrument Sans', sans-serif" font-size="14.5" font-weight="400" fill="#E3BDBF" textLength="585.48" lengthAdjust="spacingAndGlyphs">Driven by a natural curiosity for how things work and a knack for picking up new tech fast.</text>
-    <text x="48" y="222" font-family="'Instrument Sans', sans-serif" font-size="14.5" font-weight="400" fill="#E3BDBF" textLength="540.55" lengthAdjust="spacingAndGlyphs">Outside the terminal, I enjoy the world of PC building, sink hours into video games,</text>
-    <text x="48" y="246" font-family="'Instrument Sans', sans-serif" font-size="14.5" font-weight="400" fill="#E3BDBF" textLength="328.36" lengthAdjust="spacingAndGlyphs">and unwind with casual runs and squash matches.</text>
+  <g data-bounds="48 184 864 68">
+    <text x="480" y="200" text-anchor="middle" font-family="'Spline Sans Mono', monospace" font-size="14" font-weight="500" fill="#E7E1E3" letter-spacing="0.1" textLength="773.5" lengthAdjust="spacing">Driven by a natural curiosity for how things work and a knack for picking up new tech fast.</text>
+    <text x="480" y="222" text-anchor="middle" font-family="'Spline Sans Mono', monospace" font-size="14" font-weight="500" fill="#E7E1E3" letter-spacing="0.1" textLength="714" lengthAdjust="spacing">Outside the terminal, I enjoy the world of PC building, sink hours into video games,</text>
+    <text x="480" y="244" text-anchor="middle" font-family="'Spline Sans Mono', monospace" font-size="14" font-weight="500" fill="#E7E1E3" letter-spacing="0.1" textLength="399.5" lengthAdjust="spacing">and unwind with casual runs and squash matches.</text>
+    <rect x="685.75" y="231" width="8" height="16" rx="1.5" fill="#5DE6FF">
+      <animate attributeName="opacity" values="1;0" keyTimes="0;0.5" calcMode="discrete" dur="1s" repeatCount="indefinite"/>
+    </rect>
   </g>
   
-  <g class="trait-card" data-bounds="48 272 424 104">
-    <rect x="48" y="272" width="424" height="104" rx="16" fill="#211F21" stroke="#5B4041"/>
-    <line x1="64" y1="273" x2="456" y2="273" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
-    <svg x="64" y="290" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FF516A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
-    <text x="92" y="305" font-family="'Instrument Sans', sans-serif" font-size="16" font-weight="600" fill="#E7E1E3" textLength="73.09" lengthAdjust="spacingAndGlyphs">Hardware</text>
-    <text x="64" y="350" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E3BDBF" letter-spacing="0.2" textLength="176" lengthAdjust="spacing">PC Building Enthusiast</text>
+  <g class="trait-card" data-bounds="48 274 424 84">
+    <rect x="48" y="274" width="424" height="84" rx="16" fill="#211F21" stroke="#5B4041"/>
+    <line x1="64" y1="275" x2="456" y2="275" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
+    <svg x="64" y="288" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FF516A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+    <text x="92" y="303" font-family="'Instrument Sans', sans-serif" font-size="16" font-weight="600" fill="#E7E1E3" textLength="73.09" lengthAdjust="spacingAndGlyphs">Hardware</text>
+    <text x="64" y="342" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E3BDBF" letter-spacing="0.2" textLength="176" lengthAdjust="spacing">PC Building Enthusiast</text>
   </g>
-  <g class="trait-card" data-bounds="488 272 424 104">
-    <rect x="488" y="272" width="424" height="104" rx="16" fill="#211F21" stroke="#5B4041"/>
-    <line x1="504" y1="273" x2="896" y2="273" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
-    <svg x="504" y="290" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#5DE6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 8h11a4.5 4.5 0 0 1 4.3 5.7l-1 3.4a2.6 2.6 0 0 1-4.4 1.1L14.3 16H9.7l-2.1 2.2a2.6 2.6 0 0 1-4.4-1.1l-1-3.4A4.5 4.5 0 0 1 6.5 8Z"/><path d="M7.5 11.5v3M6 13h3"/><circle cx="16.5" cy="12.5" r="0.9" fill="__COLOR__" stroke="none"/><circle cx="18.5" cy="14.5" r="0.9" fill="__COLOR__" stroke="none"/></svg>
-    <text x="532" y="305" font-family="'Instrument Sans', sans-serif" font-size="16" font-weight="600" fill="#E7E1E3" textLength="78.47" lengthAdjust="spacingAndGlyphs">Downtime</text>
-    <text x="504" y="350" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E3BDBF" letter-spacing="0.2" textLength="48" lengthAdjust="spacing">Gaming</text>
+  <g class="trait-card" data-bounds="488 274 424 84">
+    <rect x="488" y="274" width="424" height="84" rx="16" fill="#211F21" stroke="#5B4041"/>
+    <line x1="504" y1="275" x2="896" y2="275" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
+    <svg x="504" y="288" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#5DE6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 8h11a4.5 4.5 0 0 1 4.3 5.7l-1 3.4a2.6 2.6 0 0 1-4.4 1.1L14.3 16H9.7l-2.1 2.2a2.6 2.6 0 0 1-4.4-1.1l-1-3.4A4.5 4.5 0 0 1 6.5 8Z"/><path d="M7.5 11.5v3M6 13h3"/><circle cx="16.5" cy="12.5" r="0.9" fill="__COLOR__" stroke="none"/><circle cx="18.5" cy="14.5" r="0.9" fill="__COLOR__" stroke="none"/></svg>
+    <text x="532" y="303" font-family="'Instrument Sans', sans-serif" font-size="16" font-weight="600" fill="#E7E1E3" textLength="78.47" lengthAdjust="spacingAndGlyphs">Downtime</text>
+    <text x="504" y="342" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E3BDBF" letter-spacing="0.2" textLength="48" lengthAdjust="spacing">Gaming</text>
   </g>
-  <g class="trait-card" data-bounds="48 392 424 104">
-    <rect x="48" y="392" width="424" height="104" rx="16" fill="#211F21" stroke="#5B4041"/>
-    <line x1="64" y1="393" x2="456" y2="393" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
-    <svg x="64" y="410" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FF516A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6M7 7v10M17 7v10M20 9v6M7 12h10"/></svg>
-    <text x="92" y="425" font-family="'Instrument Sans', sans-serif" font-size="16" font-weight="600" fill="#E7E1E3" textLength="67.52" lengthAdjust="spacingAndGlyphs">Athletics</text>
-    <text x="64" y="470" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E3BDBF" letter-spacing="0.2" textLength="112" lengthAdjust="spacing">Casual Running</text><circle cx="194" cy="470.5" r="1.8" fill="#AA888A"/><text x="200" y="470" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E3BDBF" letter-spacing="0.2" textLength="48" lengthAdjust="spacing">Squash</text>
+  <g class="trait-card" data-bounds="48 372 424 84">
+    <rect x="48" y="372" width="424" height="84" rx="16" fill="#211F21" stroke="#5B4041"/>
+    <line x1="64" y1="373" x2="456" y2="373" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
+    <svg x="64" y="386" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FF516A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6M7 7v10M17 7v10M20 9v6M7 12h10"/></svg>
+    <text x="92" y="401" font-family="'Instrument Sans', sans-serif" font-size="16" font-weight="600" fill="#E7E1E3" textLength="67.52" lengthAdjust="spacingAndGlyphs">Athletics</text>
+    <text x="64" y="440" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E3BDBF" letter-spacing="0.2" textLength="112" lengthAdjust="spacing">Casual Running</text><circle cx="194" cy="435.5" r="1.8" fill="#AA888A"/><text x="200" y="440" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E3BDBF" letter-spacing="0.2" textLength="48" lengthAdjust="spacing">Squash</text>
   </g>
-  <g class="trait-card" data-bounds="488 392 424 104">
-    <rect x="488" y="392" width="424" height="104" rx="16" fill="#211F21" stroke="#5B4041"/>
-    <line x1="504" y1="393" x2="896" y2="393" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
-    <svg x="504" y="410" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#5DE6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 2.5 5.5 13h6l-1 8.5L18.5 11h-6l1-8.5Z"/></svg>
-    <text x="532" y="425" font-family="'Instrument Sans', sans-serif" font-size="16" font-weight="600" fill="#E7E1E3" textLength="61.91" lengthAdjust="spacingAndGlyphs">Mindset</text>
-    <text x="504" y="470" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E3BDBF" letter-spacing="0.2" textLength="136" lengthAdjust="spacing">Fast Tech Learner</text>
+  <g class="trait-card" data-bounds="488 372 424 84">
+    <rect x="488" y="372" width="424" height="84" rx="16" fill="#211F21" stroke="#5B4041"/>
+    <line x1="504" y1="373" x2="896" y2="373" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
+    <svg x="504" y="386" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#5DE6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 2.5 5.5 13h6l-1 8.5L18.5 11h-6l1-8.5Z"/></svg>
+    <text x="532" y="401" font-family="'Instrument Sans', sans-serif" font-size="16" font-weight="600" fill="#E7E1E3" textLength="61.91" lengthAdjust="spacingAndGlyphs">Mindset</text>
+    <text x="504" y="440" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E3BDBF" letter-spacing="0.2" textLength="136" lengthAdjust="spacing">Fast Tech Learner</text>
   </g>
   
 </svg>
