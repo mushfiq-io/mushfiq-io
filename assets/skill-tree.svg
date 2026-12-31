@@ -19,7 +19,7 @@ text { text-rendering: geometricPrecision; }
   <g aria-hidden="true">
     <line x1="26" y1="32" x2="385.25" y2="32" stroke="#5B4041" stroke-opacity="0.85"/>
     <line x1="574.75" y1="32" x2="934" y2="32" stroke="#5B4041" stroke-opacity="0.85"/>
-    <text x="403.25" y="36.5" font-family="'Spline Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#FFB2B7" letter-spacing="1" textLength="34" lengthAdjust="spacing">0x02</text>
+    <text x="403.25" y="36.5" font-family="'Spline Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#FFB2B7" letter-spacing="1" textLength="34" lengthAdjust="spacing">0x03</text>
     <text x="446.25" y="36.5" font-family="'Spline Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#AA888A" letter-spacing="1" textLength="110.5" lengthAdjust="spacing">// SKILL TREE</text>
   </g>
 
