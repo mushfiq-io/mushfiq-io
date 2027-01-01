@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header-hero.svg" alt="Mushfiq's Repo ? mushfiq / README.md on main, fork me on GitHub badge, STATUS: LOCKED IN, MODE: LATE-NIGHT BUILD, terminal with cycling live bio" width="100%" />
+  <img src="./assets/header-hero.svg" alt="Mushfiq's Repo ? mushfiq / README.md on main, fork me on GitHub badge, github.com/mushfiq-io URL bar, terminal with cycling live bio" width="100%" />
 </p>
 
 <p align="center">
