@@ -39,33 +39,26 @@ text { text-rendering: geometricPrecision; }
       <rect class="card-bg" x="26" y="110" width="292" height="136" rx="20" fill="#211F21" stroke="#5B4041"/>
       <line x1="48" y1="111" x2="296" y2="111" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
       <g data-bounds="46 124 252 28">
-        <text x="46" y="143" font-family="'Instrument Sans', sans-serif" font-size="17" font-weight="600" fill="#E7E1E3" textLength="88.17" lengthAdjust="spacingAndGlyphs">Languages</text>
+        <text x="46" y="143" font-family="'Instrument Sans', sans-serif" font-size="19" font-weight="600" fill="#E7E1E3" textLength="98.75" lengthAdjust="spacingAndGlyphs">Languages</text>
         
         <text x="298" y="143" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#FFB2B7" textLength="15.61" lengthAdjust="spacing">03</text>
       </g>
-      <g data-bounds="46 182 252 42">
+      <g data-bounds="46 179 252 48">
         
-      <g class="skill-pill" data-bounds="46 182 61 42">
-        <rect class="pill-bg" x="46" y="182" width="61" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
-        <svg x="58" y="193.5" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 21,7 21,17 12,22 3,17 3,7" fill="#00599C"/>
-      <path d="M15.8 14.3A4.5 4.5 0 1 1 15.8 9.7L14.1 10.7A2.6 2.6 0 1 0 14.1 13.3Z" fill="#FFFFFF"/></svg>
-        <text x="86" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="8" lengthAdjust="spacing">C</text>
+      <g class="skill-pill" data-bounds="46 179 66 48">
+        <rect class="pill-bg" x="46" y="179" width="66" height="48" rx="24" fill="#100E10" stroke="#5B4041"/>
+        <svg x="58" y="192" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5921 9.1962s-.354-3.298-3.627-3.39c-3.2741-.09-4.9552 2.474-4.9552 6.14 0 3.6651 1.858 6.5972 5.0451 6.5972 3.184 0 3.5381-3.665 3.5381-3.665l6.1041.365s.36 3.31-2.196 5.836c-2.552 2.5241-5.6901 2.9371-7.8762 2.9201-2.19-.017-5.2261.034-8.1602-2.97-2.938-3.0101-3.436-5.9302-3.436-8.8002 0-2.8701.556-6.6702 4.047-9.5502C7.444.72 9.849 0 12.254 0c10.0422 0 10.7172 9.2602 10.7172 9.2602z" fill="#00599C"/></svg>
+        <text x="89" y="208.5" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="9.23" lengthAdjust="spacing">C</text>
       </g>
-      <g class="skill-pill" data-bounds="117 182 77 42">
-        <rect class="pill-bg" x="117" y="182" width="77" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
-        <svg x="129" y="193.5" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12,2 21,7 21,17 12,22 3,17 3,7" fill="#004482"/>
-      <path d="M13.8 14.3A4.2 4.2 0 1 1 13.8 9.7L12.3 10.6A2.5 2.5 0 1 0 12.3 13.4Z" fill="#FFFFFF"/>
-      <path d="M15.5 11.4H17.5M16.5 10.4V12.4M18.3 11.4H20.3M19.3 10.4V12.4" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round"/></svg>
-        <text x="157" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="24" lengthAdjust="spacing">C++</text>
+      <g class="skill-pill" data-bounds="117 179 84 48">
+        <rect class="pill-bg" x="117" y="179" width="84" height="48" rx="24" fill="#100E10" stroke="#5B4041"/>
+        <svg x="129" y="192" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.11-7.11a7.133 7.133 0 016.156 3.553l-3.076 1.78a3.567 3.567 0 00-3.08-1.78A3.56 3.56 0 008.444 12 3.56 3.56 0 0012 15.555a3.57 3.57 0 003.08-1.778l3.078 1.78A7.135 7.135 0 0112 19.11zm7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z" fill="#00599C"/></svg>
+        <text x="160" y="208.5" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="27.70" lengthAdjust="spacing">C++</text>
       </g>
-      <g class="skill-pill" data-bounds="204 182 85 42">
-        <rect class="pill-bg" x="204" y="182" width="85" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
-        <svg x="216" y="193.5" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 16.5C7 17.2 13 18.2 15.5 17C16.2 16.7 15.8 15.8 14.8 15.6" stroke="#5382A1" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-      <path d="M8.5 14C6.5 14.6 13.5 15.5 15.2 14.4" stroke="#5382A1" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-      <path d="M12.5 4C13.5 5.5 10.5 7 11.5 9.2C12 10.2 13 10.8 12.5 12" stroke="#E76F00" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-      <path d="M14.8 5.5C15.5 6.8 13.2 8 14.2 10" stroke="#E76F00" stroke-width="1.4" fill="none" stroke-linecap="round"/>
-      <path d="M7.5 19.2C10.5 20.2 15.5 19.8 17 18.8" stroke="#E76F00" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
-        <text x="244" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="32" lengthAdjust="spacing">Java</text>
+      <g class="skill-pill" data-bounds="204 179 93 48">
+        <rect class="pill-bg" x="204" y="179" width="93" height="48" rx="24" fill="#100E10" stroke="#5B4041"/>
+        <svg x="216" y="192" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M11.915 0 11.7.215C9.515 2.4 7.47 6.39 6.046 10.483c-1.064 1.024-3.633 2.81-3.711 3.551-.093.87 1.746 2.611 1.55 3.235-.198.625-1.304 1.408-1.014 1.939.1.188.823.011 1.277-.491a13.389 13.389 0 0 0-.017 2.14c.076.906.27 1.668.643 2.232.372.563.956.911 1.667.911.397 0 .727-.114 1.024-.264.298-.149.571-.33.91-.5.68-.34 1.634-.666 3.53-.604 1.903.062 2.872.39 3.559.704.687.314 1.15.664 1.925.664.767 0 1.395-.336 1.807-.9.412-.563.631-1.33.72-2.24.06-.623.055-1.32 0-2.066.454.45 1.117.604 1.213.424.29-.53-.816-1.314-1.013-1.937-.198-.624 1.642-2.366 1.549-3.236-.08-.748-2.707-2.568-3.748-3.586C16.428 6.374 14.308 2.394 12.13.215zm.175 6.038a2.95 2.95 0 0 1 2.943 2.942 2.95 2.95 0 0 1-2.943 2.943A2.95 2.95 0 0 1 9.148 8.98a2.95 2.95 0 0 1 2.942-2.942zM8.685 7.983a3.515 3.515 0 0 0-.145.997c0 1.951 1.6 3.55 3.55 3.55 1.95 0 3.55-1.598 3.55-3.55 0-.329-.046-.648-.132-.951.334.095.64.208.915.336a42.699 42.699 0 0 1 2.042 5.829c.678 2.545 1.01 4.92.846 6.607-.082.844-.29 1.51-.606 1.94-.315.431-.713.651-1.315.651-.593 0-.932-.27-1.673-.61-.741-.338-1.825-.694-3.792-.758-1.974-.064-3.073.293-3.821.669-.375.188-.659.373-.911.5s-.466.2-.752.2c-.53 0-.876-.209-1.16-.64-.285-.43-.474-1.101-.545-1.948-.141-1.693.176-4.069.823-6.614a43.155 43.155 0 0 1 1.934-5.783c.348-.167.749-.31 1.192-.425zm-3.382 4.362a.216.216 0 0 1 .13.031c-.166.56-.323 1.116-.463 1.665a33.849 33.849 0 0 0-.547 2.555 3.9 3.9 0 0 0-.2-.39c-.58-1.012-.914-1.642-1.16-2.08.315-.24 1.679-1.755 2.24-1.781zm13.394.01c.562.027 1.926 1.543 2.24 1.783-.246.438-.58 1.068-1.16 2.08a4.428 4.428 0 0 0-.163.309 32.354 32.354 0 0 0-.562-2.49 40.579 40.579 0 0 0-.482-1.652.216.216 0 0 1 .127-.03z" fill="#E76F00"/></svg>
+        <text x="247" y="208.5" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="36.93" lengthAdjust="spacing">Java</text>
       </g>
       </g>
     </g>
@@ -73,23 +66,21 @@ text { text-rendering: geometricPrecision; }
       <rect class="card-bg" x="334" y="110" width="292" height="136" rx="20" fill="#211F21" stroke="#5B4041"/>
       <line x1="356" y1="111" x2="604" y2="111" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
       <g data-bounds="354 124 252 28">
-        <text x="354" y="143" font-family="'Instrument Sans', sans-serif" font-size="17" font-weight="600" fill="#E7E1E3" textLength="74.17" lengthAdjust="spacingAndGlyphs">Frontend</text>
+        <text x="354" y="143" font-family="'Instrument Sans', sans-serif" font-size="19" font-weight="600" fill="#E7E1E3" textLength="83.07" lengthAdjust="spacingAndGlyphs">Frontend</text>
         
         <text x="606" y="143" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#5DE6FF" textLength="15.61" lengthAdjust="spacing">02</text>
       </g>
-      <g data-bounds="354 182 252 42">
+      <g data-bounds="354 179 252 48">
         
-      <g class="skill-pill" data-bounds="354 182 85 42">
-        <rect class="pill-bg" x="354" y="182" width="85" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
-        <svg x="366" y="193.5" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><polygon points="4,3 20,3 18.5,19 12,21 5.5,19" fill="#E34F26"/>
-      <path d="M7.5 7.5H16.5L16.2 10H10.2L10.4 12H16L15.4 16.8L12 17.8L8.6 16.8L8.4 14.5H10.6L10.7 15.5L12 15.9L13.3 15.5L13.5 13.8H8.2Z" fill="#FFFFFF"/></svg>
-        <text x="394" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="32" lengthAdjust="spacing">HTML</text>
+      <g class="skill-pill" data-bounds="354 179 93 48">
+        <rect class="pill-bg" x="354" y="179" width="93" height="48" rx="24" fill="#100E10" stroke="#5B4041"/>
+        <svg x="366" y="192" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z" fill="#E34F26"/></svg>
+        <text x="397" y="208.5" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="36.93" lengthAdjust="spacing">HTML</text>
       </g>
-      <g class="skill-pill" data-bounds="449 182 77 42">
-        <rect class="pill-bg" x="449" y="182" width="77" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
-        <svg x="461" y="193.5" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><polygon points="4,3 20,3 18.5,19 12,21 5.5,19" fill="#1572B6"/>
-      <path d="M7.5 7.5H16.5L16.1 10H9.8L10 12H15.9L15.3 16.8L12 17.8L8.7 16.8L8.5 14.5H10.7L10.8 15.5L12 15.9L13.2 15.5L13.5 13.7H8.4Z" fill="#FFFFFF"/></svg>
-        <text x="489" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="24" lengthAdjust="spacing">CSS</text>
+      <g class="skill-pill" data-bounds="449 179 84 48">
+        <rect class="pill-bg" x="449" y="179" width="84" height="48" rx="24" fill="#100E10" stroke="#5B4041"/>
+        <svg x="461" y="192" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M0 0v20.16A3.84 3.84 0 0 0 3.84 24h16.32A3.84 3.84 0 0 0 24 20.16V3.84A3.84 3.84 0 0 0 20.16 0Zm14.256 13.08c1.56 0 2.28 1.08 2.304 2.64h-1.608c.024-.288-.048-.6-.144-.84-.096-.192-.288-.264-.552-.264-.456 0-.696.264-.696.84-.024.576.288.888.768 1.08.72.288 1.608.744 1.92 1.296q.432.648.432 1.656c0 1.608-.912 2.592-2.496 2.592-1.656 0-2.4-1.032-2.424-2.688h1.68c0 .792.264 1.176.792 1.176.264 0 .456-.072.552-.24.192-.312.24-1.176-.048-1.512-.312-.408-.912-.6-1.32-.816q-.828-.396-1.224-.936c-.24-.36-.36-.888-.36-1.536 0-1.44.936-2.472 2.424-2.448m5.4 0c1.584 0 2.304 1.08 2.328 2.64h-1.608c0-.288-.048-.6-.168-.84-.096-.192-.264-.264-.528-.264-.48 0-.72.264-.72.84s.288.888.792 1.08c.696.288 1.608.744 1.92 1.296.264.432.408.984.408 1.656.024 1.608-.888 2.592-2.472 2.592-1.68 0-2.424-1.056-2.448-2.688h1.68c0 .744.264 1.176.792 1.176.264 0 .456-.072.552-.24.216-.312.264-1.176-.048-1.512-.288-.408-.888-.6-1.32-.816-.552-.264-.96-.576-1.2-.936s-.36-.888-.36-1.536c-.024-1.44.912-2.472 2.4-2.448m-11.031.018c.711-.006 1.419.198 1.839.63.432.432.672 1.128.648 1.992H9.336c.024-.456-.096-.792-.432-.96-.312-.144-.768-.048-.888.24-.12.264-.192.576-.168.864v3.504c0 .744.264 1.128.768 1.128a.65.65 0 0 0 .552-.264c.168-.24.192-.552.168-.84h1.776c.096 1.632-.984 2.712-2.568 2.688-1.536 0-2.496-.864-2.472-2.472v-4.032c0-.816.24-1.44.696-1.848.432-.408 1.146-.624 1.857-.63" fill="#1572B6"/></svg>
+        <text x="492" y="208.5" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="27.70" lengthAdjust="spacing">CSS</text>
       </g>
       </g>
     </g>
@@ -97,17 +88,16 @@ text { text-rendering: geometricPrecision; }
       <rect class="card-bg" x="642" y="110" width="292" height="136" rx="20" fill="#211F21" stroke="#5B4041"/>
       <line x1="664" y1="111" x2="912" y2="111" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
       <g data-bounds="662 124 252 28">
-        <text x="662" y="143" font-family="'Instrument Sans', sans-serif" font-size="17" font-weight="600" fill="#E7E1E3" textLength="76.2" lengthAdjust="spacingAndGlyphs">Database</text>
+        <text x="662" y="143" font-family="'Instrument Sans', sans-serif" font-size="19" font-weight="600" fill="#E7E1E3" textLength="85.34" lengthAdjust="spacingAndGlyphs">Database</text>
         
         <text x="914" y="143" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#FFB2B7" textLength="15.61" lengthAdjust="spacing">01</text>
       </g>
-      <g data-bounds="662 182 252 42">
+      <g data-bounds="662 179 252 48">
         
-      <g class="skill-pill" data-bounds="662 182 93 42">
-        <rect class="pill-bg" x="662" y="182" width="93" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
-        <svg x="674" y="193.5" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 17C6.5 12 9.5 7.5 14.5 6.5C17 6 19 7.5 19.5 9.5C17.5 9 16 9.5 15 10.5C16.5 11.5 18.5 13 19 15.5C16.5 14.5 14 14 12 14.5C10.5 15 9 16.5 8 18C7 17.5 6 17.2 5 17Z" fill="#00758F"/>
-      <circle cx="15.8" cy="8.2" r="0.9" fill="#F29111"/></svg>
-        <text x="702" y="207.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="40" lengthAdjust="spacing">MySQL</text>
+      <g class="skill-pill" data-bounds="662 179 103 48">
+        <rect class="pill-bg" x="662" y="179" width="103" height="48" rx="24" fill="#100E10" stroke="#5B4041"/>
+        <svg x="674" y="192" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.273.054.107.1.214.154.32l.014-.015c.094-.066.14-.172.14-.333-.04-.047-.046-.094-.08-.14-.04-.067-.126-.1-.18-.153zM5.77 18.695h-.927a50.854 50.854 0 00-.27-4.41h-.008l-1.41 4.41H2.45l-1.4-4.41h-.01a72.892 72.892 0 00-.195 4.41H0c.055-1.966.192-3.81.41-5.53h1.15l1.335 4.064h.008l1.347-4.064h1.095c.242 2.015.384 3.86.428 5.53zm4.017-4.08c-.378 2.045-.876 3.533-1.492 4.46-.482.716-1.01 1.073-1.583 1.073-.153 0-.34-.046-.566-.138v-.494c.11.017.24.026.386.026.268 0 .483-.075.647-.222.197-.18.295-.382.295-.605 0-.155-.077-.47-.23-.944L6.23 14.615h.91l.727 2.36c.164.536.233.91.205 1.123.4-1.064.678-2.227.835-3.483zm12.325 4.08h-2.63v-5.53h.885v4.85h1.745zm-3.32.135l-1.016-.5c.09-.076.177-.158.255-.25.433-.506.648-1.258.648-2.253 0-1.83-.718-2.746-2.155-2.746-.704 0-1.254.232-1.65.697-.43.508-.646 1.256-.646 2.245 0 .972.19 1.686.574 2.14.35.41.877.615 1.583.615.264 0 .506-.033.725-.098l1.325.772.36-.622zM15.5 17.588c-.225-.36-.337-.94-.337-1.736 0-1.393.424-2.09 1.27-2.09.443 0 .77.167.977.5.224.362.336.936.336 1.723 0 1.404-.424 2.108-1.27 2.108-.445 0-.77-.167-.978-.5zm-1.658-.425c0 .47-.172.856-.516 1.156-.344.3-.803.45-1.384.45-.543 0-1.064-.172-1.573-.515l.237-.476c.438.22.833.328 1.19.328.332 0 .593-.073.783-.22a.754.754 0 00.3-.615c0-.33-.23-.61-.648-.845-.388-.213-1.163-.657-1.163-.657-.422-.307-.632-.636-.632-1.177 0-.45.157-.81.47-1.085.315-.278.72-.415 1.22-.415.512 0 .98.136 1.4.41l-.213.476a2.726 2.726 0 00-1.064-.23c-.283 0-.502.068-.654.206a.685.685 0 00-.248.524c0 .328.234.61.666.85.393.215 1.187.67 1.187.67.433.305.648.63.648 1.168zm9.382-5.852c-.535-.014-.95.04-1.297.188-.1.04-.26.04-.274.167.055.053.063.14.11.214.08.134.218.313.346.407.14.11.28.216.427.31.26.16.555.255.81.416.145.094.293.213.44.313.073.05.12.14.214.172v-.02c-.046-.06-.06-.147-.105-.214-.067-.067-.134-.127-.2-.193a3.223 3.223 0 00-.695-.675c-.214-.146-.682-.35-.77-.595l-.013-.014c.146-.013.32-.066.46-.106.227-.06.435-.047.67-.106.106-.027.213-.06.32-.094v-.06c-.12-.12-.21-.283-.334-.395a8.867 8.867 0 00-1.104-.823c-.21-.134-.476-.22-.697-.334-.08-.04-.214-.06-.26-.127-.12-.146-.19-.34-.275-.514a17.69 17.69 0 01-.547-1.163c-.12-.262-.193-.523-.34-.763-.69-1.137-1.437-1.826-2.586-2.5-.247-.14-.543-.2-.856-.274-.167-.008-.334-.02-.5-.027-.11-.047-.216-.174-.31-.235-.38-.24-1.364-.76-1.644-.072-.18.434.267.862.422 1.082.115.153.26.328.34.5.047.116.06.235.107.356.106.294.207.622.347.897.073.14.153.287.247.413.054.073.146.107.167.227-.094.136-.1.334-.154.5-.24.757-.146 1.693.194 2.25.107.166.362.534.703.393.3-.12.234-.5.32-.835.02-.08.007-.133.048-.187v.015c.094.188.188.367.274.555.206.328.566.668.867.895.16.12.287.328.487.402v-.02h-.015c-.043-.058-.1-.086-.154-.133a3.445 3.445 0 01-.35-.4 8.76 8.76 0 01-.747-1.218c-.11-.21-.202-.436-.29-.643-.04-.08-.04-.2-.107-.24-.1.146-.247.273-.32.453-.127.288-.14.642-.188 1.01-.027.007-.014 0-.027.014-.214-.052-.287-.274-.367-.46-.2-.475-.233-1.238-.06-1.785.047-.14.247-.582.167-.716-.042-.127-.174-.2-.247-.303a2.478 2.478 0 01-.24-.427c-.16-.374-.24-.788-.414-1.162-.08-.173-.22-.354-.334-.513-.127-.18-.267-.307-.368-.52-.033-.073-.08-.194-.027-.274.014-.054.042-.075.094-.09.088-.072.335.022.422.062.247.1.455.194.662.334.094.066.195.193.315.226h.14c.214.047.455.014.655.073.355.114.675.28.962.46a5.953 5.953 0 012.085 2.286c.08.154.115.295.188.455.14.33.313.663.455.982.14.315.275.636.476.897.1.14.502.213.682.286.133.06.34.115.46.188.23.14.454.3.67.454.11.076.443.243.463.378z" fill="#4479A1"/></svg>
+        <text x="705" y="208.5" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="46.16" lengthAdjust="spacing">MySQL</text>
       </g>
       </g>
     </g>
@@ -115,20 +105,20 @@ text { text-rendering: geometricPrecision; }
       <rect class="card-bg" x="26" y="262" width="292" height="136" rx="20" fill="#211F21" stroke="#5B4041"/>
       <line x1="48" y1="263" x2="296" y2="263" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
       <g data-bounds="46 276 252 28">
-        <text x="46" y="295" font-family="'Instrument Sans', sans-serif" font-size="17" font-weight="600" fill="#E7E1E3" textLength="72.97" lengthAdjust="spacingAndGlyphs">Software</text>
+        <text x="46" y="295" font-family="'Instrument Sans', sans-serif" font-size="19" font-weight="600" fill="#E7E1E3" textLength="81.73" lengthAdjust="spacingAndGlyphs">Software</text>
         
         <text x="298" y="295" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#5DE6FF" textLength="15.61" lengthAdjust="spacing">01</text>
       </g>
-      <g data-bounds="46 334 252 42">
+      <g data-bounds="46 331 252 48">
         
-      <g class="skill-pill" data-bounds="46 334 93 42">
-        <rect class="pill-bg" x="46" y="334" width="93" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
-        <svg x="58" y="345.5" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3.5H12V10.5H8.5A3.5 3.5 0 0 1 8.5 3.5Z" fill="#F24E1E"/>
+      <g class="skill-pill" data-bounds="46 331 103 48">
+        <rect class="pill-bg" x="46" y="331" width="103" height="48" rx="24" fill="#100E10" stroke="#5B4041"/>
+        <svg x="58" y="344" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 3.5H12V10.5H8.5A3.5 3.5 0 0 1 8.5 3.5Z" fill="#F24E1E"/>
       <path d="M12 3.5H15.5A3.5 3.5 0 0 1 15.5 10.5H12V3.5Z" fill="#FF7262"/>
       <path d="M8.5 10.5H12V17.5H8.5A3.5 3.5 0 0 1 8.5 10.5Z" fill="#A259FF"/>
       <circle cx="15.5" cy="14" r="3.5" fill="#1ABCFE"/>
       <path d="M8.5 17.5H12V21A3.5 3.5 0 0 1 8.5 17.5Z" fill="#0ACF83"/></svg>
-        <text x="86" y="359.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="40" lengthAdjust="spacing">Figma</text>
+        <text x="89" y="360.5" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="46.16" lengthAdjust="spacing">Figma</text>
       </g>
       </g>
     </g>
@@ -136,29 +126,29 @@ text { text-rendering: geometricPrecision; }
       <rect class="card-bg" x="334" y="262" width="600" height="136" rx="20" fill="#211F21" stroke="#5B4041"/>
       <line x1="356" y1="263" x2="912" y2="263" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
       <g data-bounds="354 276 560 28">
-        <text x="354" y="295" font-family="'Instrument Sans', sans-serif" font-size="17" font-weight="600" fill="#E7E1E3" textLength="193.89" lengthAdjust="spacingAndGlyphs">Workflow &amp; Prototyping</text>
+        <text x="354" y="295" font-family="'Instrument Sans', sans-serif" font-size="19" font-weight="600" fill="#E7E1E3" textLength="217.16" lengthAdjust="spacingAndGlyphs">Workflow &amp; Prototyping</text>
         
-        <g data-bounds="561.89 277.9 84.81 22">
-          <rect x="561.89" y="277.9" width="84.81" height="22" rx="11" fill="#100E10" stroke="#5B4041"/>
-          <text x="571.89" y="292.86" font-family="'Spline Sans Mono', monospace" font-size="11" font-weight="600" fill="#64DCA0" letter-spacing="0.6" textLength="64.81" lengthAdjust="spacing">AI-NATIVE</text>
+        <g data-bounds="585.89 277.9 84.81 22">
+          <rect x="585.89" y="277.9" width="84.81" height="22" rx="11" fill="#100E10" stroke="#5B4041"/>
+          <text x="595.89" y="292.86" font-family="'Spline Sans Mono', monospace" font-size="11" font-weight="600" fill="#64DCA0" letter-spacing="0.6" textLength="64.81" lengthAdjust="spacing">AI-NATIVE</text>
         </g>
         <text x="914" y="295" text-anchor="end" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#FFB2B7" textLength="15.61" lengthAdjust="spacing">02</text>
       </g>
-      <g data-bounds="354 334 560 42">
+      <g data-bounds="354 331 560 48">
         
-      <g class="skill-pill" data-bounds="354 334 141 42">
-        <rect class="pill-bg" x="354" y="334" width="141" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
-        <svg x="366" y="345.5" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L19.5 19.5H15.8L12 10.8L8.2 19.5H4.5L12 3Z" fill="#5DE6FF"/>
+      <g class="skill-pill" data-bounds="354 331 158 48">
+        <rect class="pill-bg" x="354" y="331" width="158" height="48" rx="24" fill="#100E10" stroke="#5B4041"/>
+        <svg x="366" y="344" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3L19.5 19.5H15.8L12 10.8L8.2 19.5H4.5L12 3Z" fill="#5DE6FF"/>
       <circle cx="12" cy="17.5" r="2" fill="#FF516A"/></svg>
-        <text x="394" y="359.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="88" lengthAdjust="spacing">Antigravity</text>
+        <text x="397" y="360.5" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="101.55" lengthAdjust="spacing">Antigravity</text>
       </g>
-      <g class="skill-pill" data-bounds="505 334 157 42">
-        <rect class="pill-bg" x="505" y="334" width="157" height="42" rx="21" fill="#100E10" stroke="#5B4041"/>
-        <svg x="517" y="345.5" width="19" height="19" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2" fill="#4285F4"/>
+      <g class="skill-pill" data-bounds="516 331 176 48">
+        <rect class="pill-bg" x="516" y="331" width="176" height="48" rx="24" fill="#100E10" stroke="#5B4041"/>
+        <svg x="528" y="344" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2" fill="#4285F4"/>
       <rect x="13" y="4" width="7" height="7" rx="3.5" fill="#EA4335"/>
       <rect x="4" y="13" width="7" height="7" rx="3.5" fill="#FBBC05"/>
       <rect x="13" y="13" width="7" height="7" rx="2" fill="#34A853"/></svg>
-        <text x="545" y="359.68" font-family="'Spline Sans Mono', monospace" font-size="13" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="104" lengthAdjust="spacing">Google Stitch</text>
+        <text x="559" y="360.5" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="120.02" lengthAdjust="spacing">Google Stitch</text>
       </g>
       </g>
     </g>
