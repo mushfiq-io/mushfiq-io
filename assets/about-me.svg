@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="548" viewBox="0 0 960 548" role="img" aria-label="About Me — CS Undergrad, Tech Aspirant, Former Officer Cadet (BMA); PC building, gaming, running, squash">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="590" viewBox="0 0 960 590" role="img" aria-label="About Me — CS Undergrad, Tech Aspirant, Former Officer Cadet (BMA); PC building, gaming, running, squash">
   <title>About Me — CS Undergrad, Tech Aspirant, Former Officer Cadet (BMA); PC building, gaming, running, squash</title>
   <style><![CDATA[
 
@@ -18,7 +18,7 @@ text { text-rendering: geometricPrecision; }
 
   ]]></style>
   
-  <rect x="0.5" y="0.5" width="959" height="547" rx="20" fill="#151315" stroke="#5B4041"/>
+  <rect x="0.5" y="0.5" width="959" height="589" rx="20" fill="#151315" stroke="#5B4041"/>
   
   <g aria-hidden="true">
     <line x1="26" y1="32" x2="393.75" y2="32" stroke="#5B4041" stroke-opacity="0.85"/>
@@ -27,7 +27,7 @@ text { text-rendering: geometricPrecision; }
     <text x="454.75" y="36.5" font-family="'Spline Sans Mono', monospace" font-size="12.5" font-weight="600" fill="#AA888A" letter-spacing="1" textLength="93.5" lengthAdjust="spacing">// ABOUT ME</text>
   </g>
 
-  <rect x="24" y="58" width="912" height="466" rx="20" fill="#1D1B1D" stroke="#5B4041"/>
+  <rect x="24" y="58" width="912" height="508" rx="20" fill="#1D1B1D" stroke="#5B4041"/>
 
   <g data-bounds="48 78 864 30">
     <svg x="48" y="78" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#FF516A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.4"/><path d="M5 20c0-3.8 3.1-6.4 7-6.4s7 2.6 7 6.4"/></svg>
@@ -45,53 +45,53 @@ text { text-rendering: geometricPrecision; }
     <text x="507" y="151.5" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="700" fill="#E7E1E3" letter-spacing="0.2" textLength="240" lengthAdjust="spacing">Former Officer Cadet (BMA)</text>
   </g>
   
-  <g data-bounds="48 184 864 68">
-    <text x="480" y="202" text-anchor="middle" font-family="'Spline Sans Mono', monospace" font-size="15.5" font-weight="500" fill="#E7E1E3" letter-spacing="0.1" textLength="856.10" lengthAdjust="spacing">Driven by a natural curiosity for how things work and a knack for picking up new tech fast.</text>
-    <text x="480" y="226" text-anchor="middle" font-family="'Spline Sans Mono', monospace" font-size="15.5" font-weight="500" fill="#E7E1E3" letter-spacing="0.1" textLength="790.40" lengthAdjust="spacing">Outside the terminal, I enjoy the world of PC building, sink hours into video games,</text>
-    <text x="480" y="250" text-anchor="middle" font-family="'Spline Sans Mono', monospace" font-size="15.5" font-weight="500" fill="#E7E1E3" letter-spacing="0.1" textLength="442.25" lengthAdjust="spacing">and unwind with casual runs and squash matches.</text>
-    <rect x="703" y="235" width="9" height="18" rx="1.5" fill="#5DE6FF">
+  <g data-bounds="48 196 864 100">
+    <text x="480" y="220" text-anchor="middle" font-family="'Spline Sans Mono', monospace" font-size="15.5" font-weight="500" fill="#E7E1E3" letter-spacing="0.1" textLength="856.10" lengthAdjust="spacing">Driven by a natural curiosity for how things work and a knack for picking up new tech fast.</text>
+    <text x="480" y="254" text-anchor="middle" font-family="'Spline Sans Mono', monospace" font-size="15.5" font-weight="500" fill="#E7E1E3" letter-spacing="0.1" textLength="790.40" lengthAdjust="spacing">Outside the terminal, I enjoy the world of PC building, sink hours into video games,</text>
+    <text x="480" y="288" text-anchor="middle" font-family="'Spline Sans Mono', monospace" font-size="15.5" font-weight="500" fill="#E7E1E3" letter-spacing="0.1" textLength="442.25" lengthAdjust="spacing">and unwind with casual runs and squash matches.</text>
+    <rect x="703" y="273" width="9" height="18" rx="1.5" fill="#5DE6FF">
       <animate attributeName="opacity" values="1;0" keyTimes="0;0.5" calcMode="discrete" dur="1s" repeatCount="indefinite"/>
     </rect>
   </g>
   
-  <g class="trait-card" data-bounds="48 292 424 86">
-    <rect class="card-bg" x="48" y="292" width="424" height="86" rx="16" fill="#211F21" stroke="#5B4041"/>
-    <rect class="accent-bar" x="48" y="304" width="4" height="62" rx="2" fill="#FF516A"/>
-    <line x1="64" y1="293" x2="456" y2="293" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
-    <g class="hobby-icon" transform="translate(76,324)" fill="none" stroke="#FF516A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <g class="trait-card" data-bounds="48 332 424 86">
+    <rect class="card-bg" x="48" y="332" width="424" height="86" rx="16" fill="#211F21" stroke="#5B4041"/>
+    <rect class="accent-bar" x="48" y="344" width="4" height="62" rx="2" fill="#FF516A"/>
+    <line x1="64" y1="333" x2="456" y2="293" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
+    <g class="hobby-icon" transform="translate(76,364)" fill="none" stroke="#FF516A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v10H4z"/><path d="M8 19h8"/><path d="M12 15v4"/></svg>
     </g>
-    <text class="hobby-name" x="110" y="340" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="202.4" lengthAdjust="spacing">PC Building Enthusiast</text>
+    <text class="hobby-name" x="110" y="380" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="202.4" lengthAdjust="spacing">PC Building Enthusiast</text>
   </g>
 
-  <g class="trait-card" data-bounds="488 292 424 86">
-    <rect class="card-bg" x="488" y="292" width="424" height="86" rx="16" fill="#211F21" stroke="#5B4041"/>
-    <rect class="accent-bar" x="488" y="304" width="4" height="62" rx="2" fill="#5DE6FF"/>
-    <line x1="504" y1="293" x2="896" y2="293" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
-    <g class="hobby-icon" transform="translate(516,324)" fill="none" stroke="#5DE6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <g class="trait-card" data-bounds="488 332 424 86">
+    <rect class="card-bg" x="488" y="332" width="424" height="86" rx="16" fill="#211F21" stroke="#5B4041"/>
+    <rect class="accent-bar" x="488" y="344" width="4" height="62" rx="2" fill="#5DE6FF"/>
+    <line x1="504" y1="333" x2="896" y2="293" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
+    <g class="hobby-icon" transform="translate(516,364)" fill="none" stroke="#5DE6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.5 8.5h9a3.5 3.5 0 0 1 3.3 4.6l-.8 2.4a2.2 2.2 0 0 1-3.7.8L13.8 15h-3.6l-1.5 1.3a2.2 2.2 0 0 1-3.7-.8l-.8-2.4A3.5 3.5 0 0 1 7.5 8.5Z"/><path d="M8 11.5v2M7 12.5h2"/><circle cx="15.5" cy="12" r="0.8" fill="#5DE6FF" stroke="none"/><circle cx="17.2" cy="13.5" r="0.8" fill="#5DE6FF" stroke="none"/></svg>
     </g>
-    <text class="hobby-name" x="550" y="340" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="55.2" lengthAdjust="spacing">Gaming</text>
+    <text class="hobby-name" x="550" y="380" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="55.2" lengthAdjust="spacing">Gaming</text>
   </g>
 
-  <g class="trait-card" data-bounds="48 400 424 86">
-    <rect class="card-bg" x="48" y="400" width="424" height="86" rx="16" fill="#211F21" stroke="#5B4041"/>
-    <rect class="accent-bar" x="48" y="412" width="4" height="62" rx="2" fill="#FF516A"/>
-    <line x1="64" y1="401" x2="456" y2="401" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
-    <g class="hobby-icon" transform="translate(76,432)" fill="none" stroke="#FF516A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <g class="trait-card" data-bounds="48 440 424 86">
+    <rect class="card-bg" x="48" y="440" width="424" height="86" rx="16" fill="#211F21" stroke="#5B4041"/>
+    <rect class="accent-bar" x="48" y="452" width="4" height="62" rx="2" fill="#FF516A"/>
+    <line x1="64" y1="441" x2="456" y2="401" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
+    <g class="hobby-icon" transform="translate(76,472)" fill="none" stroke="#FF516A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="13" cy="5" r="1.6"/><path d="M9 20l2-4 2-1 2 1 1 4"/><path d="M7 13l3-2 2 1 3-1 2 2"/></svg>
     </g>
-    <text class="hobby-name" x="110" y="448" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="128.8" lengthAdjust="spacing">Casual Running</text>
+    <text class="hobby-name" x="110" y="488" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="128.8" lengthAdjust="spacing">Casual Running</text>
   </g>
 
-  <g class="trait-card" data-bounds="488 400 424 86">
-    <rect class="card-bg" x="488" y="400" width="424" height="86" rx="16" fill="#211F21" stroke="#5B4041"/>
-    <rect class="accent-bar" x="488" y="412" width="4" height="62" rx="2" fill="#5DE6FF"/>
-    <line x1="504" y1="401" x2="896" y2="401" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
-    <g class="hobby-icon" transform="translate(516,432)" fill="none" stroke="#5DE6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <g class="trait-card" data-bounds="488 440 424 86">
+    <rect class="card-bg" x="488" y="440" width="424" height="86" rx="16" fill="#211F21" stroke="#5B4041"/>
+    <rect class="accent-bar" x="488" y="452" width="4" height="62" rx="2" fill="#5DE6FF"/>
+    <line x1="504" y1="441" x2="896" y2="401" stroke="#E7E1E3" stroke-opacity="0.04" stroke-linecap="round"/>
+    <g class="hobby-icon" transform="translate(516,472)" fill="none" stroke="#5DE6FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="9" r="5.5"/><path d="M14 14l5 5"/><path d="M6.5 6.5l5 5M9 4v10M4 9h10"/></svg>
     </g>
-    <text class="hobby-name" x="550" y="448" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="55.2" lengthAdjust="spacing">Squash</text>
+    <text class="hobby-name" x="550" y="488" font-family="'Spline Sans Mono', monospace" font-size="15" font-weight="600" fill="#E7E1E3" letter-spacing="0.2" textLength="55.2" lengthAdjust="spacing">Squash</text>
   </g>
 
 </svg>
