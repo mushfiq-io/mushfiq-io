@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/about-me.svg" alt="About Me — CS Undergrad, Tech Aspirant, Former Officer Cadet (BMA). Hobbies: PC Building Enthusiast, Gaming, Casual Running, Squash, Fast Tech Learner" width="100%" />
+  <img src="./assets/about-me.svg" alt="About Me — CS Undergrad, Tech Aspirant, Former Officer Cadet (BMA). Hobbies: PC Building Enthusiast, Gaming, Casual Running, Squash" width="100%" />
 </p>
 
 <p align="center">
